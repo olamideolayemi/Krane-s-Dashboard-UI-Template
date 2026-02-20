@@ -1,0 +1,62 @@
+:root {
+  --ds-font-sans: "Inter", "Segoe UI", sans-serif;
+  --ds-font-mono: "JetBrains Mono", monospace;
+
+  --ds-space-1: 0.25rem;
+  --ds-space-2: 0.5rem;
+  --ds-space-3: 0.75rem;
+  --ds-space-4: 1rem;
+  --ds-space-5: 1.25rem;
+  --ds-space-6: 1.5rem;
+  --ds-space-7: 2rem;
+  --ds-space-8: 2.5rem;
+
+  --ds-radius-xs: 0.375rem;
+  --ds-radius-sm: 0.5rem;
+  --ds-radius-md: 0.75rem;
+  --ds-radius-lg: 1rem;
+  --ds-radius-xl: 1.25rem;
+
+  --ds-shadow-xs: 0 1px 2px rgba(13, 18, 34, 0.08);
+  --ds-shadow-sm: 0 4px 14px rgba(13, 18, 34, 0.08);
+  --ds-shadow-md: 0 10px 28px rgba(13, 18, 34, 0.12);
+  --ds-shadow-lg: 0 18px 40px rgba(13, 18, 34, 0.16);
+
+  --ds-text-xs: 0.75rem;
+  --ds-text-sm: 0.875rem;
+  --ds-text-md: 1rem;
+  --ds-text-lg: 1.125rem;
+  --ds-text-xl: 1.5rem;
+
+  --ds-bg: 250 40% 98%;
+  --ds-surface: 0 0% 100%;
+  --ds-surface-muted: 220 33% 96%;
+  --ds-border: 225 24% 88%;
+  --ds-text: 224 32% 14%;
+  --ds-text-muted: 223 12% 45%;
+  --ds-primary: 228 93% 60%;
+  --ds-primary-foreground: 0 0% 100%;
+  --ds-secondary: 223 17% 92%;
+  --ds-secondary-foreground: 224 32% 16%;
+  --ds-success: 160 80% 35%;
+  --ds-warning: 38 92% 49%;
+  --ds-danger: 352 79% 57%;
+  --ds-info: 215 90% 52%;
+}
+
+.dark {
+  --ds-bg: 223 34% 9%;
+  --ds-surface: 224 29% 12%;
+  --ds-surface-muted: 224 24% 16%;
+  --ds-border: 226 21% 27%;
+  --ds-text: 220 18% 93%;
+  --ds-text-muted: 221 12% 66%;
+  --ds-primary: 228 92% 67%;
+  --ds-primary-foreground: 224 32% 9%;
+  --ds-secondary: 224 22% 23%;
+  --ds-secondary-foreground: 220 18% 93%;
+  --ds-success: 161 76% 44%;
+  --ds-warning: 40 94% 60%;
+  --ds-danger: 352 86% 66%;
+  --ds-info: 208 92% 60%;
+}

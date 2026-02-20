@@ -1,0 +1,27 @@
+{
+  "name": "admin-dashboard-ui-system",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "corepack pnpm -r --parallel --filter @apps/* dev",
+    "build": "corepack pnpm -r build",
+    "lint": "corepack pnpm -r lint",
+    "typecheck": "corepack pnpm -r typecheck",
+    "storybook": "pnpm --filter @apps/docs storybook",
+    "playground": "pnpm --filter @apps/playground dev",
+    "add:component": "node cli/add-component.mjs add",
+    "add:template": "node cli/add-component.mjs add template"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "@storybook/*": "9.1.19",
+      "storybook": "9.1.19"
+    }
+  }
+}

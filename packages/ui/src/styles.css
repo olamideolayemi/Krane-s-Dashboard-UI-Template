@@ -1,0 +1,13 @@
+@import "../../tokens/src/tokens.css";
+@import "../../themes/src/presets.css";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--ds-font-sans);
+  background: hsl(var(--ds-bg));
+  color: hsl(var(--ds-text));
+}

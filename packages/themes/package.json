@@ -1,0 +1,13 @@
+{
+  "name": "@acme/themes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "echo \"themes: no build required\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo \"themes: no lint configured\""
+  }
+}

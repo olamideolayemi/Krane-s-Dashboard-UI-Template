@@ -1,0 +1,12 @@
+{
+  "name": "admin-ui",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "admin-ui": "./add-component.mjs"
+  },
+  "files": [
+    "add-component.mjs"
+  ]
+}
